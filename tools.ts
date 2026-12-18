@@ -15,10 +15,11 @@ import { z } from "zod";
 
 // --> Mock Product Catalog
 const MOCK_CATALOG = [
-    {id: "product_1", name: "Roses", category: "valentines", price: 100, stock: 13 },
-    {id: "product_2", name: "Proteas", category: "exotic", price: 85, stock: 10},
-    {id: "product_3", name: "Hydrangeas", category: "focal", price: 75, stock: 8},
-    {id: "product_4", name: "Tulips", category: "focal", price: 80, stock: 5},
+    {id: "001", name: "Roses", category: "valentines", price: 100, stock: 13 },
+    {id: "002", name: "Proteas", category: "exotic", price: 85, stock: 10},
+    {id: "003", name: "Hydrangeas", category: "focal", price: 75, stock: 8},
+    {id: "004", name: "Tulips", category: "focal", price: 80, stock: 5},
+    {id: "005", name: "SunFlowers", category: "single-stem", price: 60, stock: 5}
 ];
 
 // --> Zod Schemas (define exact arguments the AI can pass here)
