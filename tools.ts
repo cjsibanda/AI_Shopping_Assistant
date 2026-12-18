@@ -1,5 +1,5 @@
 ///////////////////////////////////////////////////////////////////////
-// tools.ts (The Capabilities) - CJ 12/17/2026
+// tools.ts (The Capabilities) - CJ 12/18/2026
 // Will house the deterministic functions the agent can 
 // invoke via tool calling
 // 
